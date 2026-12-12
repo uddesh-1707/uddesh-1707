@@ -1,16 +1,16 @@
-## Hi there 👋
+### Hey, I'm Uddesh Bhagyawant
 
-<!--
-**uddesh-1707/uddesh-1707** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an IT undergraduate at PICT, Pune, interested in software development, distributed systems, and AI.
 
-Here are some ideas to get you started:
+I enjoy competitive programming and building projects to explore concepts beyond the classroom.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Building
+
+- **[Chronos](https://github.com/uddesh-1707/chronos)** - A distributed task scheduler built with C++17, gRPC, PostgreSQL, and Docker.
+- **[Automated HRMS](https://github.com/uddesh-1707/Automated-HR-Intelligance)** - An HRMS platform with AI-powered recruitment and multi-agent HR assistance.
+- **[CodeVault](https://github.com/uddesh-1707/codevault)** - An automated tracker for LeetCode problem-solving progress.
+
+#### Interests
+
+C++ · Distributed Systems · Competitive Programming · Agentic AI
+
