@@ -5,7 +5,7 @@
 
 <a href="https://github.com/uddesh-1707/exchange-replay"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/exchange-replay-dark.svg">
-  <img alt="Exchange Replay: approval-gated retail support agent. Every write needs the customer\'s approval and a supervisor\'s approval, and a retry of the same commit reuses its stored receipt. 0 of 197 committed writes skipped the customer\'s yes; tau-squared-bench retail pass^1 0.600 against 0.656 for the stock agent." src="assets/exchange-replay-light.svg">
+  <img alt="Exchange Replay: approval-gated retail support agent. Every write needs the customer's approval and a supervisor's approval, and a retry of the same commit reuses its stored receipt. 0 of 366 committed writes across two runs skipped the customer's yes; in the single-model tau-squared-bench retail run, pass^1 is 0.600 against 0.656 for the stock agent." src="assets/exchange-replay-light.svg">
 </picture></a>
 
 Python, LangGraph, MCP, Arize Phoenix · [Repository](https://github.com/uddesh-1707/exchange-replay) · [Live demo](https://exchange-replay.onrender.com/)
