@@ -5,7 +5,7 @@
 
 <a href="https://github.com/uddesh-1707/exchange-replay"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/exchange-replay-dark.svg">
-  <img alt="Exchange Replay: approval-gated retail support agent. 0 of 366 gated commits made without consent; tau-squared-bench retail pass^1 0.600 against 0.656 for the stock agent." src="assets/exchange-replay-light.svg">
+  <img alt="Exchange Replay: approval-gated retail support agent. 0 of 197 committed writes skipped the customer's consent; tau-squared-bench retail pass^1 0.600 against 0.656 for the stock agent." src="assets/exchange-replay-light.svg">
 </picture></a>
 
 Python, LangGraph, MCP, Arize Phoenix · [Repository](https://github.com/uddesh-1707/exchange-replay) · [Live demo](https://exchange-replay.onrender.com/)
