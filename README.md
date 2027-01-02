@@ -1,16 +1,18 @@
-### Hey, I'm Uddesh Bhagyawant
+# Uddesh Bhagyawant
 
-I'm an IT undergraduate at PICT, Pune, interested in software development, distributed systems, and AI.
+Final-year IT student at PICT, Pune (graduating 2027). I build backend and AI systems, and I'm open to backend and AI engineering roles.
 
-I enjoy competitive programming and building projects to explore concepts beyond the classroom.
+## Projects
 
-#### Building
+- **[Exchange Replay](https://github.com/uddesh-1707/exchange-replay)** ([live demo](https://exchange-replay.onrender.com/)): a retail support agent where every write needs the customer's approval and a supervisor's approval, and a retry of the same commit reuses its stored receipt. 0 of 366 committed writes across two runs skipped the customer's yes; on the single-model τ²-bench retail run, pass^1 is 0.600 against 0.656 for the stock agent. Python, LangGraph, MCP.
+- **[Chronos](https://github.com/uddesh-1707/chronos)**: a distributed task scheduler in Java 21 (Spring Boot, gRPC, PostgreSQL). Coordinators claim tasks straight from PostgreSQL with `FOR UPDATE SKIP LOCKED`, with no lock manager. 100,000 claims showed 0 duplicates across 1 to 8 coordinators, and a stopped worker is dropped in under 15 seconds.
+- [Automated HRMS](https://github.com/uddesh-1707/Automated-HR-Intelligance): AI-powered recruitment and multi-agent HR assistance.
+- [CodeVault](https://github.com/uddesh-1707/codevault): an automated tracker for LeetCode problem-solving progress.
 
-- **[Chronos](https://github.com/uddesh-1707/chronos)** - A distributed task scheduler built with C++17, gRPC, PostgreSQL, and Docker.
-- **[Automated HRMS](https://github.com/uddesh-1707/Automated-HR-Intelligance)** - An HRMS platform with AI-powered recruitment and multi-agent HR assistance.
-- **[CodeVault](https://github.com/uddesh-1707/codevault)** - An automated tracker for LeetCode problem-solving progress.
+## Interests
 
-#### Interests
+Distributed systems, agentic AI, competitive programming (500+ problems solved, LeetCode 1700+, CodeChef 1500+).
 
-C++ · Distributed Systems · Competitive Programming · Agentic AI
+## Contact
 
+[LinkedIn](https://www.linkedin.com/in/uddesh-bhagyawant-5973b528a/) · [uddeshtnp@gmail.com](mailto:uddeshtnp@gmail.com)
